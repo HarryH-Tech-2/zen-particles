@@ -1,0 +1,8 @@
+{
+  "name": "ZenParticles - Interactive Hand & Voice 3D Visualizer",
+  "description": "A high-performance 3D particle system controlled by hand gestures and microphone input. Transform particles into sacred shapes like the Heart, Saturn, and Buddha using real-time tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
